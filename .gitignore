@@ -1,0 +1,33 @@
+# OS-generated files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.env
+.venv/
+venv/
+.envrc
+
+# Archive files containing lab evidence
+*.zip
+*.7z
+*.rar
+
+# Raw network evidence
+*.pcap
+*.pcapng
+
+# Environment files and secrets
+.env
+.env.local
+*.key
+*.pem
+*.pub
+id_*
+*_secret*
