@@ -15,8 +15,10 @@ A portfolio of hands-on security investigations covering Linux authentication, W
 | Case study | Platform / evidence | Focus | Status |
 |---|---|---|---|
 | [Brutus](Linux-Investigations/Brutus/README.md) | Linux `auth.log` and `wtmp` | SSH brute-force activity, account creation, privileged access | Documented from completed HTB task results; raw-log validation pending |
-| Assistant | Windows PCA artefacts | Suspicious downloads, Rclone execution, collection and cleanup | Planned |
-| CincoDeTiburon | PCAPNG | Malicious download, process activity and possible exfiltration | Planned |
+| [SpookyPass](Linux-Investigations/SpookyPass/README.md) | Linux ELF binary (`pass`) | Hardcoded password in compiled binary, reverse engineering | Documented from completed HTB task results and public walkthrough |
+| Assistant | Windows PCA artefacts | Suspicious downloads, Rclone execution, collection and cleanup | Documented from raw evidence; validation pending |
+| [CincoDeTiburon](Network-Investigations/CincoDeTiburon/README.md) | PCAPNG | Malicious download, process activity and possible exfiltration | Documented from raw PCAPNG analysis; validation pending |
+| [FortySeven-2](Windows-Investigations/FortySeven-2/README.md) | Windows malware sample (`DANGER.zip`) | Malware analysis challenge; password-protected sample | Documented from completed HTB task results; raw-sample analysis pending |
 
 ### Status legend
 
@@ -45,10 +47,29 @@ These reports follow Security Operations Center (SOC) and incident response docu
 ```text
 SOC-Investigation-Reports/
 ├── README.md                      # Portfolio index, approach, and standards
-└── Linux-Investigations/
-    └── Brutus/
-        ├── README.md              # Brutus investigation report
-        └── timeline.md            # Brutus event timeline
+├── Linux-Investigations/
+│   ├── Brutus/
+│   │   ├── README.md              # Brutus investigation report
+│   │   └── timeline.md            # Brutus event timeline
+│   └── SpookyPass/
+│       ├── README.md              # SpookyPass investigation report
+│       ├── investigation.md       # SpookyPass detailed walkthrough
+│       └── timeline.md            # SpookyPass event timeline
+├── Network-Investigations/
+│   └── CincoDeTiburon/
+│       ├── README.md              # CincoDeTiburon investigation report
+│       ├── investigation.md       # CincoDeTiburon detailed walkthrough
+│       └── timeline.md            # CincoDeTiburon event timeline
+└── Windows-Investigations/
+    ├── Assistant/
+    │   ├── README.md              # Assistant investigation report
+    │   ├── investigation.md       # Assistant detailed walkthrough
+    │   ├── timeline.md            # Assistant event timeline
+    │   └── screenshots/           # Assistant screenshots
+    └── FortySeven-2/
+        ├── README.md              # FortySeven-2 investigation report
+        ├── investigation.md       # FortySeven-2 detailed walkthrough
+        └── timeline.md            # FortySeven-2 event timeline
 ```
 
 ## Disclaimer
