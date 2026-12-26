@@ -19,6 +19,7 @@ A portfolio of hands-on security investigations covering Linux authentication, W
 | Assistant | Windows PCA artefacts | Suspicious downloads, Rclone execution, collection and cleanup | Documented from raw evidence; validation pending |
 | [CincoDeTiburon](Network-Investigations/CincoDeTiburon/README.md) | PCAPNG | Malicious download, process activity and possible exfiltration | Documented from raw PCAPNG analysis; validation pending |
 | [FortySeven-2](Windows-Investigations/FortySeven-2/README.md) | Windows malware sample (`DANGER.zip`) | Malware analysis challenge; password-protected sample | Documented from completed HTB task results; raw-sample analysis pending |
+| [Flag Command](Web-Investigations/Flag-Command/README.md) | HTB Web challenge | Completion documented | Completion documented |
 
 ### Status legend
 
