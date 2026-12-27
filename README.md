@@ -16,6 +16,7 @@ A portfolio of hands-on security investigations covering Linux authentication, W
 |---|---|---|---|
 | [Brutus](Linux-Investigations/Brutus/README.md) | Linux `auth.log` and `wtmp` | SSH brute-force activity, account creation, privileged access | Documented from completed HTB task results; raw-log validation pending |
 | [SpookyPass](Linux-Investigations/SpookyPass/README.md) | Linux ELF binary (`pass`) | Hardcoded password in compiled binary, reverse engineering | Documented from completed HTB task results and public walkthrough |
+| [SSHole](Linux-Investigations/SSHole/README.md) | Linux forensic artefacts | SSH authentication bypass investigation | Completion documented |
 | Assistant | Windows PCA artefacts | Suspicious downloads, Rclone execution, collection and cleanup | Documented from raw evidence; validation pending |
 | [CincoDeTiburon](Network-Investigations/CincoDeTiburon/README.md) | PCAPNG | Malicious download, process activity and possible exfiltration | Documented from raw PCAPNG analysis; validation pending |
 | [FortySeven-2](Windows-Investigations/FortySeven-2/README.md) | Windows malware sample (`DANGER.zip`) | Malware analysis challenge; password-protected sample | Documented from completed HTB task results; raw-sample analysis pending |
@@ -52,15 +53,20 @@ SOC-Investigation-Reports/
 │   ├── Brutus/
 │   │   ├── README.md              # Brutus investigation report
 │   │   └── timeline.md            # Brutus event timeline
-│   └── SpookyPass/
-│       ├── README.md              # SpookyPass investigation report
-│       ├── investigation.md       # SpookyPass detailed walkthrough
-│       └── timeline.md            # SpookyPass event timeline
+│   ├── SpookyPass/
+│   │   ├── README.md              # SpookyPass investigation report
+│   │   ├── investigation.md       # SpookyPass detailed walkthrough
+│   │   └── timeline.md            # SpookyPass event timeline
+│   └── SSHole/
+│       └── README.md              # SSHole completion entry
 ├── Network-Investigations/
 │   └── CincoDeTiburon/
 │       ├── README.md              # CincoDeTiburon investigation report
 │       ├── investigation.md       # CincoDeTiburon detailed walkthrough
 │       └── timeline.md            # CincoDeTiburon event timeline
+├── Web-Investigations/
+│   └── Flag-Command/
+│       └── README.md              # Flag Command completion entry
 └── Windows-Investigations/
     ├── Assistant/
     │   ├── README.md              # Assistant investigation report
