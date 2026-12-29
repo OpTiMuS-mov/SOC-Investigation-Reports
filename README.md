@@ -21,6 +21,7 @@ A portfolio of hands-on security investigations covering Linux authentication, W
 | [CincoDeTiburon](Network-Investigations/CincoDeTiburon/README.md) | PCAPNG | Malicious download, process activity and possible exfiltration | Documented from raw PCAPNG analysis; validation pending |
 | [FortySeven-2](Windows-Investigations/FortySeven-2/README.md) | Windows malware sample (`DANGER.zip`) | Malware analysis challenge; password-protected sample | Documented from completed HTB task results; raw-sample analysis pending |
 | [BFT](Windows-Investigations/BFT/README.md) | NTFS `$MFT` (~307 MB, 171,927 records) | MFT forensics: phishing ZIP, Zone.Identifier IOC, batch stager, time stomping, C2 `43.204.110.203:6666` | Documented from direct `$MFT` analysis; validation pending |
+| [Unit42](Windows-Investigations/Unit42/README.md) | Sysmon operational EVTX | Endpoint log analysis: Dropbox delivery, double-extension binary, time stomping, C2 `93.184.216.34:80` | Documented from direct Sysmon analysis; validation pending |
 | [Flag Command](Web-Investigations/Flag-Command/README.md) | HTB Web challenge | Completion documented | Completion documented |
 
 ### Status legend
@@ -78,6 +79,10 @@ SOC-Investigation-Reports/
     │   ├── README.md              # BFT investigation report
     │   ├── investigation.md       # BFT detailed walkthrough
     │   └── timeline.md            # BFT event timeline
+    ├── Unit42/
+    │   ├── README.md              # Unit42 investigation report
+    │   ├── investigation.md       # Unit42 detailed walkthrough
+    │   └── timeline.md            # Unit42 event timeline
     └── FortySeven-2/
         ├── README.md              # FortySeven-2 investigation report
         ├── investigation.md       # FortySeven-2 detailed walkthrough
